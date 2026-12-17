@@ -3740,5 +3740,23 @@
       "just_happy": 6,
       "aphrodisiac": 4
     }
+  },
+  "sw670403": {
+    "lineage": "Trainwreck x Hawaiian (Barney's Farm, popularized by the 2008 Seth Rogen/James Franco film of the same name)",
+    "therapeutic": "Stress relief, depression, fatigue, mild anxiety, ADD/ADHD symptom management, mood elevation",
+    "negative": "Dry mouth, dry eyes, mild paranoia at high doses, potential anxiety in THC-sensitive users, dizziness — use with caution given 84.7% THC concentration in vape format",
+    "aroma": "A vibrant burst of fresh tropical pineapple and mango layered over bright citrus zest, with a grounding undercurrent of cedar and fresh pine needles. The Ocimene adds a subtle sweet, floral herbaceousness that lifts the entire profile into something genuinely exotic and uplifting.",
+    "misc": "Pineapple Express is one of the most recognizable strains in cannabis culture, originally bred by Barney's Farm and winning multiple Cannabis Cup awards. In traditional flower form it typically tests between 17–25% THC, making this Halara vape at 84.7% a significantly concentrated experience best suited for experienced consumers. Ideal for daytime or early afternoon use, this sativa-leaning hybrid pairs well with creative tasks, social activities, or outdoor adventures — start with short puffs and titrate slowly due to the elevated THC potency.",
+    "mood_ratings": {
+      "wind_down": 6,
+      "deep_sleep": 3,
+      "anxiety_relief": 4,
+      "lift_up": 6,
+      "get_creative": 7,
+      "get_social": 5,
+      "pain_body": 4,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
   }
 }
