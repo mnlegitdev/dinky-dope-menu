@@ -3884,5 +3884,41 @@
       "just_happy": 6,
       "aphrodisiac": 6
     }
+  },
+  "sw674651": {
+    "lineage": "Zkittlez x Kush Mints (Seed Junky Genetics / Dying Breed Seeds collaboration lineage); Zkittlez itself descends from Grape Ape x Grapefruit, while Kush Mints is a cross of Animal Mints x Bubba Kush — Blue Zushi is a phenotype of the Zushi (Zkittlez x Kush Mints) lineage, sometimes attributed to Seed Junky Genetics",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, muscle tension, insomnia (onset), mood elevation, appetite stimulation",
+    "negative": "Dry mouth, dry eyes, possible dizziness or anxiety at high doses due to elevated THC (71.5%), couch-lock with heavy consumption, not recommended for novice concentrate users without titrated dosing",
+    "aroma": "Blue Zushi opens with a lush, candy-sweet grape and berry bouquet layered over cool minty exhale, with earthy floral undertones from linalool and geraniol grounding the sweetness into something rich and complex. Subtle piney brightness from pinene lifts the profile, while caryophyllene adds a faint spicy depth that lingers on the palate.",
+    "misc": "As a live rosin product from Float Cannabis, Blue Zushi is solventless-extracted and preserves the full terpene profile of the fresh-frozen plant, delivering exceptional flavor fidelity and a clean, full-spectrum effect. With 71.5% THC, this is a potent concentrate best suited for experienced consumers and ideal for evening or late-afternoon use given its relaxing and euphoric effects. The Zushi lineage has gained strong recognition in West Coast markets for its unique candy-mint genetic expression and photogenic, trichome-dense flower structure.",
+    "mood_ratings": {
+      "wind_down": 9,
+      "deep_sleep": 8,
+      "anxiety_relief": 6,
+      "lift_up": 3,
+      "get_creative": 5,
+      "get_social": 3,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
+  },
+  "sw674654": {
+    "lineage": "GMO (Garlic Cookies) x Member of Berrics (MOB) x Meat Breath — GMO is a cross of Girl Scout Cookies x Chemdawg; MOB is a Berrics phenotype; Meat Breath is Meatloaf x Bubba Kush (Thug Pug Genetics)",
+    "therapeutic": "Chronic pain, muscle tension, insomnia, anxiety, appetite stimulation, stress relief, inflammation",
+    "negative": "Dry mouth, dry eyes, heavy sedation, couch-lock at higher doses, possible dizziness or paranoia in low-tolerance users, not recommended for daytime productivity",
+    "aroma": "An intensely pungent, dank wave of roasted garlic and funky diesel hits first, giving way to a creamy, earth-laden sweetness with subtle herbal and floral undertones courtesy of linalool and bisabolol. The overall nose is loud, savory, and deeply complex — reminiscent of a garlic-butter dough with a fuel-soaked finish.",
+    "misc": "Hoagie Breath is a heavily indica-leaning hybrid born from a powerhouse trifecta of funk-forward genetics, combining the legendary garlic-and-chem punch of GMO with the dense, resinous body effect of Meat Breath and the potency amplification of MOB. As a live rosin at 69.6% THC, this concentrate retains a rich terpene profile that delivers a true full-spectrum experience, making it best suited for evening or nighttime use. Consumers should start with a small dab due to the high potency; this product is ideal for experienced users seeking deep physical relaxation and sedation.",
+    "mood_ratings": {
+      "wind_down": 9,
+      "deep_sleep": 8,
+      "anxiety_relief": 6,
+      "lift_up": 3,
+      "get_creative": 4,
+      "get_social": 3,
+      "pain_body": 5,
+      "just_happy": 5,
+      "aphrodisiac": 4
+    }
   }
 }
