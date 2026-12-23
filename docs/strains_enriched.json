@@ -3959,5 +3959,41 @@
     "negative": "Note: THC value of 552.3% is a data error — likely should read 5.523mg or 55.23mg per gummy. Overconsumption may cause anxiety, paranoia, dizziness, dry mouth, and sedation. New users should start with half a gummy or less.",
     "aroma": "These gummies carry a bright, tropical burst of sweet pineapple and sun-ripened mango, evoking a fresh fruit stand in warm weather. The candy sweetness is prominent with a subtle tangy citrus finish.",
     "misc": "No Coast Rosin is known for solventless rosin-based products, suggesting this edible uses high-quality, clean rosin extraction which may preserve a broader terpene profile than distillate-based gummies. IMPORTANT: The listed THC percentage of 552.3% is physically impossible — please verify the actual mg dosage per piece with the retailer or packaging before consuming. Standard gummies typically range from 2.5mg to 10mg THC per piece; always start low and wait at least 90 minutes before redosing."
+  },
+  "sw680852": {
+    "lineage": "GG4 (Gorilla Glue #4) x Blue Dream (Blueberry x Haze) — GG4 originally from GG Strains LLC",
+    "therapeutic": "Stress relief, anxiety reduction, mild pain management, fatigue, depression, mood elevation",
+    "negative": "Dry mouth, dry eyes, possible paranoia or anxiety at high doses due to elevated THC (31.2%), mild dizziness, potential couch-lock in later stages of the high",
+    "aroma": "An intoxicating blend of sweet blueberry and floral notes riding over a pungent, earthy skunk base inherited from GG4, with fresh pine and subtle spice weaving through the backend. The nose opens bright and fruity before settling into a deep, resinous woodiness that lingers.",
+    "misc": "Glue Dream is a resin-heavy hybrid combining the sticky, high-THC potency of Gorilla Glue #4 with the uplifting, berry-forward euphoria of Blue Dream, making it a crowd-pleasing cross for both recreational and functional users. At 31.2% THC this is a high-potency offering best suited for experienced consumers — novices should approach with caution and start with a single puff. Best enjoyed in the late afternoon or early evening when focus and elevated mood are desired without full sedation; the indica lean may produce increasing body relaxation as the high progresses.",
+    "mood_ratings": {
+      "wind_down": 8,
+      "deep_sleep": 8,
+      "anxiety_relief": 6,
+      "lift_up": 3,
+      "get_creative": 4,
+      "get_social": 3,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
+  },
+  "sw680858": {
+    "lineage": "Chem's Sister x Sour Dubb x Chocolate Diesel (GG Strains, originally bred by Joesy Whales and Lone Watcher)",
+    "therapeutic": "Chronic pain, muscle tension, stress, depression, insomnia, appetite stimulation, headaches",
+    "negative": "Dry mouth, dry eyes, potential anxiety or paranoia at higher doses, couch-lock with heavy consumption, dizziness in low-tolerance users",
+    "aroma": "An intensely pungent and complex nose of dark roasted coffee and bitter chocolate layered over sharp diesel fuel and pine resin, with a subtle earthy, chemical undertone that lingers. The sour chemical backbone cuts through the sweetness, making for a bold, memorable olfactory experience.",
+    "misc": "GG#4 (originally 'Gorilla Glue #4') was created accidentally by GG Strains and became legendary after winning multiple Cannabis Cups in 2014, including first place at the High Times Jamaican World Cup. At 19.5% THC this Float Cannabis pre-roll sits within the strain's typical range of 18–25%, delivering a heavy-handed yet initially euphoric and cerebral onset that gradually settles into deep full-body relaxation — best suited for late afternoon or evening use. Buds are characteristically dense, frosty with thick white trichomes, and sticky enough to earn the name, making this a solid choice for experienced consumers seeking potent stress and pain relief.",
+    "mood_ratings": {
+      "wind_down": 4,
+      "deep_sleep": 2,
+      "anxiety_relief": 4,
+      "lift_up": 7,
+      "get_creative": 3,
+      "get_social": 6,
+      "pain_body": 5,
+      "just_happy": 6,
+      "aphrodisiac": 5
+    }
   }
 }
